@@ -110,7 +110,7 @@ footer#contact{padding:36px 0 46px;gap:24px;flex-wrap:wrap}
 .email,.profiles{display:flex;align-items:center}
 .email{position:relative;gap:3px;color:#3b5363}
 #address{user-select:all;overflow-wrap:anywhere}
-.email button{background:none;border:0;color:var(--gold);cursor:pointer;padding:0;width:36px;height:36px;border-radius:50%}
+.email button{appearance:none;background:none;border:0;color:var(--gold);cursor:pointer;padding:0;width:36px;height:36px;border-radius:50%}
 .email button svg{display:block;margin:auto}
 .email button:hover,.email button:focus-visible{background:#f0e8d6;color:var(--ink)}
 .email [role=status]{position:absolute;top:100%;font-size:13px;color:var(--gold)}
@@ -122,5 +122,9 @@ footer#contact{flex-direction:column;align-items:center;padding:30px 0;gap:27px}
 .signature{display:flex;flex-direction:column;gap:4px}
 .signature>svg{align-self:center;margin:0 0 6px}
 .email{margin-right:-12px}
+.email button{width:44px;height:44px}
+.profiles a{display:inline-flex;align-items:center;min-height:44px}
+.signature strong{text-align:center;margin:0}
+footer#contact{gap:18px}
 .email [role=status]{width:100%;text-align:center}
 }
