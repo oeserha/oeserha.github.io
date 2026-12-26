@@ -103,10 +103,24 @@ article section.demo{padding:26px;margin:36px 0;border:1px solid var(--line);bor
 summary .research{margin-left:7px;vertical-align:middle}
 .card small,article>small{flex-wrap:wrap;gap:5px 10px}
 .paper a{display:inline-block;font-size:16px;color:var(--ink);text-underline-offset:4px}
-footer{flex-wrap:wrap}
-.email{display:flex;align-items:center;gap:10px;flex-wrap:wrap;position:relative}
+footer#contact{padding:36px 0 46px;gap:24px;flex-wrap:wrap}
+.signature{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:16px}
+.signature>svg{grid-row:1/3;align-self:start;margin-top:5px}
+.signature strong{font:normal 25px/1.2 Georgia,serif}
+.email,.profiles{display:flex;align-items:center}
+.email{position:relative;gap:3px;color:#3b5363}
 #address{user-select:all;overflow-wrap:anywhere}
-.email button{background:transparent;color:inherit;border:1px solid var(--line);border-radius:5px;font:inherit;font-size:14px;padding:7px 10px;cursor:pointer}
-.email button:hover{background:var(--ink);color:white}
-.email [role=status]{position:absolute;bottom:100%;font-size:13px;background:#faf9f4}
-footer:target .email{outline:2px solid #bd9446;outline-offset:6px;border-radius:3px}
+.email button{background:none;border:0;color:var(--gold);cursor:pointer;padding:0;width:36px;height:36px;border-radius:50%}
+.email button svg{display:block;margin:auto}
+.email button:hover,.email button:focus-visible{background:#f0e8d6;color:var(--ink)}
+.email [role=status]{position:absolute;top:100%;font-size:13px;color:var(--gold)}
+.profiles{gap:22px;font-weight:500}
+.profiles:before{content:"";width:4px;height:4px;border-radius:50%;background:#bb9346;order:1}
+.profiles a:last-child{order:2}
+@media(max-width:640px){
+footer#contact{flex-direction:column;align-items:center;padding:30px 0;gap:27px}
+.signature{display:flex;flex-direction:column;gap:4px}
+.signature>svg{align-self:center;margin:0 0 6px}
+.email{margin-right:-12px}
+.email [role=status]{width:100%;text-align:center}
+}

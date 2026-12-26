@@ -7,8 +7,8 @@ copyButton.addEventListener('click', async () => {
   clearTimeout(reset);
   try {
     await navigator.clipboard.writeText(address.textContent);
-    message.textContent = 'Email address copied.';
-    copyButton.textContent = 'Copied!';
+    message.textContent = 'Email copied';
+
   } catch {
     const range = document.createRange();
     range.selectNodeContents(address);
@@ -19,6 +19,6 @@ copyButton.addEventListener('click', async () => {
   }
   reset = setTimeout(() => {
     message.textContent = '';
-    copyButton.textContent = 'Copy email';
-  }, 5000);
+
+  }, 3000);
 });
